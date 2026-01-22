@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+
+# Next
+.next/
+out/
+
+# Strapi
+cms/.cache/
+cms/build/
+cms/.tmp/
+
+# OS
+.DS_Store
+Thumbs.db
